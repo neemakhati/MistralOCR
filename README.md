@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📄 Invoice OCR System - Complete Documentation
 
 **Production-ready invoice data extraction using Mistral AI**
@@ -604,4 +605,3 @@ python3 test_production.py
 ---
 
 **Questions? Check the approach-specific READMEs in each folder!**
-
