@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📄 Invoice OCR System - Complete Documentation
 
 **Production-ready invoice data extraction using Mistral AI**
